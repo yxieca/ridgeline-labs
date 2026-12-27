@@ -13,6 +13,7 @@ authored in Markdown with a custom layout in `_layouts/default.html`.
 | `/`                              | `index.md`                   |
 | `/privacy-policy.html`           | `privacy-policy.md`          |
 | `/privacy-handyyi.html`          | `privacy-handyyi.md`         |
+| `/privacy-bridgely.html`          | `privacy-bridgely.md`        |
 | `/solunar-trail-manual.html`     | `solunar-trail-manual.md`    |
 
 The `.html` permalinks are stable URLs that ship inside the Android
