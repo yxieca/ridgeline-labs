@@ -19,3 +19,5 @@ Small, focused Android apps.
 **HandyYi** — [Privacy Policy](/ridgeline-labs/privacy-handyyi.html)
 
 **Airgap Audio** — [User Manual](/ridgeline-labs/airgap-manual.html) · [Privacy Policy](/ridgeline-labs/privacy-airgap.html)
+
+**Bridgely** — [Privacy Policy](/ridgeline-labs/privacy-bridgely.html)
